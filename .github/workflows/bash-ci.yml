@@ -2,7 +2,7 @@ name: Bash CI CA 2
 
 on:
   push:
-    branches: [ main ]
+    branches: [ BASH-CI ]
     paths:
       - '**.sh' # For this one we need .sh files
 
