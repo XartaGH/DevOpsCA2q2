@@ -1,0 +1,204 @@
+    1  gcloud projects list
+    2  cat ~/.ssh/id_rsa.pub
+    3  eval $(ssh-agent -s)
+    4  ssh-keygen -t rsa -b 4096 -C "ratikop1@gmail.com"
+    5  ssh-add ~/.ssh/id_rsa
+    6  cat ~/.ssh/id_rsa.pub
+    7  ssh -T git@github.com
+    8  gpg --full-generate-key
+    9  gpg --list-secret-keys --keyid-format=long
+   10  gpg --armor --export FACA6C74DFED51F
+   11  gpg --armor --export FACA6C74DFED51FC
+   12  cl
+   13  ci
+   14  git config --global user.name "Maksym Hrynko"
+   15  git config --global user.emal "ratikop1@gmail.com"
+   16  git config --global init.defaultBranch main
+   17  gpg --list-secret-keys --keyid-format=long
+   18  git config --global user.signingkey E18C1F28DC48915D
+   19  git config --global commit.gpgsign true
+   20  echo 'export GPG_TTY=$(tty)' >> ~/.bashrc
+   21  source ~/.bashrc
+   22  gcloud list projects
+   23  gcloud projects lis
+   24  gcloud projects list
+   25  ssh -T git@github.com
+   26  gh auth login
+   27  gh api user
+   28  дs
+   29  ls
+   30  cd ~
+   31  lks
+   32  ls
+   33  git clone git@github.com:pearse1104/X00227917.git test
+   34  cd test/
+   35  ls
+   36  nano test.txt
+   37  git add .
+   38  git commit -m "Perms check from GCloud"
+   39  git config --global user.email "ratikop1@gmail.com"
+   40  git config --global user.name "Maksym Hrynko"
+   41  git commit -m "Perms check from GCloud"
+   42  git push
+   43  ssh -T git@github.com
+   44  gh auth status
+   45  git config --global init.defaultBranch main
+   46  git config --list
+   47  ls
+   48  mkdir devopsca
+   49  cd devopsca
+   50  git clone git@github.com:pearse1104/CA1-CLOUD.git
+   51  cd CA1-CLOUD/
+   52  bash user.sh
+   53  git init
+   54  git add .
+   55  git commit -m "Task 7 Q1"
+   56  ls
+   57  git status
+   58  git log --oneline --graph
+   59  git branch -M main
+   60  git remote add origin https://github.com/XartaGH/devopsCA1cloud.git
+   61  git remote
+   62  git remote origin
+   63  git remote remove origin
+   64  git remote add origin https://github.com/XartaGH/devopsCA1cloud.git
+   65  git branch -M main
+   66  git push -u origin main
+   67  git remote remove origin
+   68  git remote add origin git@github.com:XartaGH/devopsCA1cloud.git
+   69  git branch -M main
+   70  git push -u origin main
+   71  cd ..
+   72  git clone git@github.com:pearse1104/X00227917.git
+   73  cp ./CA1-CLOUD/user.sh ./X00227917/user.sh
+   74  cd ./X00227917/
+   75  ls
+   76  bash user.sh
+   77  ls
+   78  git status
+   79  git add .
+   80  git commit -m "Task 3 Q2"
+   81  git push
+   82  git switch -c myCloudBranch
+   83  nano myID.txt
+   84  git status
+   85  git add .
+   86  git commit -m "Task 4 Q2"
+   87  git push
+   88  git config --global push.autoSetupRemote true
+   89  git push
+   90  git switch main
+   91  git merge myCloudBranch
+   92  git status
+   93  git push
+   94  history > history.txt
+   95  git add .
+   96  git commit -m "Task 5 Q2"
+   97  git push
+   98  ssh -T git@github.com
+   99  gh auth status
+  100  echo pizdec
+  101  clear
+  102  ls
+  103  mdkir devopsca2
+  104  mkdir devopsca2 && cd devospca2
+  105  cd devopsca2
+  106  git clone git@github.com:pearse1104/devopsCA2q1.git
+  107  cd devopsCA2q1/
+  108  git remote
+  109  git remote remove origin
+  110  git remote add origin https://github.com/XartaGH/DevOpsCA2q1.git
+  111  nano cicd.yml 
+  112  ls
+  113  mkdir .github
+  114  cd .git
+  115  cd ..
+  116  cd .github
+  117  mkdir workflows
+  118  cd ..
+  119  mv ./cicd.yml ./.github/workflows/
+  120  git status
+  121  git add .
+  122  git remove origin
+  123  git remote remove origin
+  124  git remote add origin git@github.com:XartaGH/DevOpsCA2q1.git
+  125  git branch -M main
+  126  git push -u origin main
+  127  ls
+  128  cd .github
+  129  ls
+  130  cd workflows/
+  131  ls
+  132  git status
+  133  git commit -m "Workflow fix"
+  134  git push
+  135  cd ../..
+  136  nano index.html 
+  137  git add .
+  138  git commit -m "HTML Change"
+  139  git push
+  140  whoami > Me.txt
+  141  history > History.txt
+  142  git add .
+  143  git commit -m "Add history and identity"
+  144  git push
+  145  cd ..
+  146  git clone git@github.com:pearse1104/devopsCA2q2.git
+  147  cd ./devopsCA2q2
+  148  ls
+  149  git remote remove origin
+  150  git remote add origin https://github.com/XartaGH/DevOpsCA2q2.git
+  151  git branch -M main
+  152  git push -u origin main
+  153  git remote remove origin
+  154  git remote add origin git@github.com:XartaGH/DevOpsCA2q2.git
+  155  git branch -M main
+  156  git push -u origin main
+  157  mkdir .github
+  158  cd .github/
+  159  mkdir workflows
+  160  cd ..
+  161  ls
+  162  cd .github/workflows/
+  163  nano cicd.yml
+  164  cd ../..
+  165  rm bash-ci.yml 
+  166  git status
+  167  cd .github/workflows/
+  168  nano cicd.yml 
+  169  cd ../..
+  170  git status
+  171  ls
+  172  git add .
+  173  git status
+  174  git commit -m "CI for Bash"
+  175  cd .github/workflows/
+  176  mv cicd.yml bash-ci.yml
+  177  cd ../..
+  178  git status
+  179  git add .
+  180  git commit -m "Bash CI Rename"
+  181  git push
+  182  nano hello.sh
+  183  git add .
+  184  nano index.html
+  185  git commit -m "Bash fix"
+  186  git push
+  187  nano hello.sh
+  188  nano index.html
+  189  git add .
+  190  git commit -m "Bash fix #2"
+  191  git push
+  192  nano .github/workflows/bash-ci.yml 
+  193  git add .
+  194  git commit -m "CI Change"
+  195  git push
+  196  git switch -c BASH-CI
+  197  nano hello.sh
+  198  git add .
+  199  git commit -m "Bash update"
+  200  git push
+  201  git checkout main && git merge BASH-CI
+  202  git push
+  203  whoami > Me.txt
+  204  history > History.txt
